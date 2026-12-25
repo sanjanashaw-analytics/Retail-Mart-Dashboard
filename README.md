@@ -11,7 +11,8 @@ An interactive Power BI report for **Retail-Mart** published in [`Retail-Mart-Da
 
 -- **Theme:** Fluent 2 (`Fluent2-CY26SU08.json`).
 - **Model & Layout:** Includes `DataModel`, `DiagramLayout`, and `Metadata` inside the `.pbix` archive.
-![Retail-Mart Dashboard Overview](assets/dashboard-overview.png)
+
+"C:\Users\User\OneDrive\Desktop\Pictures\Screenshots\Screenshot 2026-12-25 132139.png"
 ## Setup & Usage
 
 1. Clone or download [`Retail-Mart-Dashboard`](https://github.com/sanjanashaw-analytics/Retail-Mart-Dashboard/tree/main).
